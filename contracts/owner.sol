@@ -28,8 +28,6 @@ contract Vault {
         require(ok, "failed");
     }
 
-    // -------- ERC20 --------
-
     function depositToken(address token, uint amount) external {
         require(amount > 0, "zero");
 
